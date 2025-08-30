@@ -1,0 +1,23 @@
+.l-style {
+  list-style-type: none;
+}
+.deva {
+  background-color: #1e293b;
+  border-radius: 10px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  width: 300px;
+  color: white;
+  padding: 10px;
+  height: 300px;
+}
+.lokesh {
+  height: 80px;
+  width: 80px;
+}
+.won {
+  color: #18ed66;
+}
+.lost {
+  color: #e31a1a;
+}

@@ -1,0 +1,21 @@
+.main {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-size: cover;
+  height: 100vh;
+}
+.image {
+  height: 60px;
+  width: 40px;
+}
+
+.home-cont {
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Bree Serif';
+}
+.ul-style {
+  display: flex;
+  flex-wrap: wrap;
+}

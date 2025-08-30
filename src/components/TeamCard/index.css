@@ -1,0 +1,24 @@
+.list-style {
+  list-style-type: none;
+}
+.teamImage {
+  height: 80px;
+  width: 60px;
+}
+.list-cont {
+  display: flex;
+
+  margin-right: 20px;
+  margin-bottom: 20px;
+  align-items: center;
+  border: 1px solid #475569;
+  border-radius: 5px;
+  font-family: 'Bree Serif';
+  padding: 10px;
+  justify-content: center;
+  width: 400px;
+  background-color: rgba(71, 85, 105, 0.5);
+}
+.teamName {
+  color: white;
+}

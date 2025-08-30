@@ -1,0 +1,19 @@
+.team-single {
+  background-image: linear-gradient(to bottom, #d91c1f, #a4261d, #1e293b);
+  background-size: cover;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  align-items: center;
+}
+.banner-image {
+  height: 30vh;
+  width: 600px;
+}
+.ul-style {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
